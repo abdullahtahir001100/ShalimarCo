@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="47" height="47" viewBox="0 0 47 47">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Mask" width="47" height="47" rx="6" fill="#f2f2f2"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <rect id="Rectangle_2412" data-name="Rectangle 2412" width="35.881" height="31.179" fill="none" stroke="#b1b1b1" stroke-width="1.2"/>
+    </clipPath>
+  </defs>
+  <g id="Group_3344" data-name="Group 3344" transform="translate(-25 -255)">
+    <g id="Logo" transform="translate(25 255)">
+      <rect id="Mask-2" data-name="Mask" width="47" height="47" rx="6" fill="#f2f2f2"/>
+    </g>
+    <g id="Group_3332" data-name="Group 3332" transform="translate(31.001 263)" clip-path="url(#clip-path-2)">
+      <path id="Path_3982" data-name="Path 3982" d="M83.437,205.253H78.044a2.7,2.7,0,0,1-2.7-2.7h0V189.078" transform="translate(-69.539 -174.498)" fill="none" stroke="#b1b1b1" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"/>
+      <path id="Path_3983" data-name="Path 3983" d="M285.092,205.253h5.392a2.7,2.7,0,0,0,2.7-2.7h0V189.078" transform="translate(-263.109 -174.498)" fill="none" stroke="#b1b1b1" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"/>
+      <path id="Path_3984" data-name="Path 3984" d="M5.5,20.326,23.016,5.5,40.533,20.326" transform="translate(-5.076 -5.075)" fill="none" stroke="#b1b1b1" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"/>
+      <path id="Path_3985" data-name="Path 3985" d="M355.086,22.978h5.391v5.391" transform="translate(-327.705 -21.206)" fill="none" stroke="#b1b1b1" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"/>
+      <rect id="Rectangle_2408" data-name="Rectangle 2408" width="4.245" height="4.245" transform="translate(12.358 13.541)" fill="none" stroke="#b1b1b1" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"/>
+      <rect id="Rectangle_2409" data-name="Rectangle 2409" width="4.245" height="4.245" transform="translate(19.277 13.541)" fill="none" stroke="#b1b1b1" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"/>
+      <rect id="Rectangle_2410" data-name="Rectangle 2410" width="4.245" height="4.245" transform="translate(12.358 20.263)" fill="none" stroke="#b1b1b1" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"/>
+      <rect id="Rectangle_2411" data-name="Rectangle 2411" width="4.245" height="4.245" transform="translate(19.277 20.263)" fill="none" stroke="#b1b1b1" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"/>
+    </g>
+  </g>
+</svg>
